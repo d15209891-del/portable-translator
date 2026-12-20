@@ -1,0 +1,36 @@
+# PyInstaller 中间产物与发布目录
+build/
+dist/
+build_setup/
+dist_setup/
+*.spec.bak
+
+# 本地运行时数据（配置、密钥、历史、缓存，不上传）
+data/
+*.log
+pt_uninst_err.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# 打包用的独立 Python 环境（不入库）
+_build/
+
+# 发布产物（通过 GitHub Releases 上传，不进源码仓）
+release/
+
+# 编辑器 / 系统杂项
+.vscode/
+.idea/
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
+# 上传用的临时汇总目录
+_upload/

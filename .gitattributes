@@ -1,0 +1,17 @@
+# 文本文件统一用 LF，避免 Windows / macOS / Linux 提交时整文件 diff
+* text=auto eol=lf
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.spec  text eol=lf
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# 二进制资源
+*.exe   binary
+*.ico   binary
+*.png   binary
+*.jpg   binary
+*.zip   binary
